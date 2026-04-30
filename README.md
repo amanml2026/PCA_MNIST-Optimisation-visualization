@@ -108,7 +108,6 @@ Reason: PCA is a linear method and cannot fully separate complex patterns
 ## 📂 Project Structure
 
 .
-├── mnist_dataset.csv
 ├── pca_knn.ipynb
 ├── README.md
 
